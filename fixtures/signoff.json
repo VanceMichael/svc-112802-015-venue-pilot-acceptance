@@ -1,0 +1,32 @@
+[
+  {
+    "id": "SG-8",
+    "pilot": "PILOT-2",
+    "deliverable": "导览试用",
+    "approvalScope": [
+      "east"
+    ],
+    "observationRef": "OBS-71",
+    "seenRevision": "B1"
+  },
+  {
+    "id": "SG-9",
+    "pilot": "PILOT-2",
+    "deliverable": "交付上线",
+    "approvalScope": [
+      "courtyard"
+    ],
+    "observationRef": "OBS-72",
+    "seenRevision": "B2"
+  },
+  {
+    "id": "SG-10",
+    "pilot": "PILOT-3",
+    "deliverable": "导览试用",
+    "approvalScope": [
+      "courtyard"
+    ],
+    "observationRef": "OBS-72",
+    "seenRevision": "B2"
+  }
+]

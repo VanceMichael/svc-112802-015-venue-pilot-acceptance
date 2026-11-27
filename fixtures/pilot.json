@@ -1,0 +1,27 @@
+[
+  {
+    "id": "PILOT-2",
+    "vendor": "vendor-a",
+    "venues": [
+      "hall-7",
+      "hall-9"
+    ],
+    "baselineRevision": "B1",
+    "deliverables": {
+      "导览试用": 80000,
+      "交付上线": 220000
+    }
+  },
+  {
+    "id": "PILOT-3",
+    "vendor": "vendor-a",
+    "venues": [
+      "hall-9"
+    ],
+    "baselineRevision": "B2",
+    "deliverables": {
+      "导览试用": 78000,
+      "交付上线": 190000
+    }
+  }
+]

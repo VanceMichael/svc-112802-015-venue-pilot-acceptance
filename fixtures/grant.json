@@ -1,0 +1,40 @@
+[
+  {
+    "id": "GR-1",
+    "pilot": "PILOT-2",
+    "rooms": [
+      "courtyard",
+      "east"
+    ],
+    "visitorGroups": [
+      "docents",
+      "invited"
+    ],
+    "purpose": "试用",
+    "revision": 1
+  },
+  {
+    "id": "GR-2",
+    "pilot": "PILOT-2",
+    "rooms": [
+      "courtyard"
+    ],
+    "visitorGroups": [
+      "docents"
+    ],
+    "purpose": "试用",
+    "revision": 2
+  },
+  {
+    "id": "GR-9",
+    "pilot": "PILOT-3",
+    "rooms": [
+      "courtyard"
+    ],
+    "visitorGroups": [
+      "docents"
+    ],
+    "purpose": "正式",
+    "revision": 1
+  }
+]

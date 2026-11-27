@@ -1,0 +1,22 @@
+[
+  {
+    "id": "TR-7",
+    "runRef": "hall7-r11",
+    "source": "hall-7",
+    "pilot": "PILOT-2",
+    "room": "east",
+    "visitorGroup": "invited",
+    "materialRevision": "B1",
+    "sign": "OBS-71"
+  },
+  {
+    "id": "TR-8",
+    "runRef": "hall7-r12",
+    "source": "hall-7",
+    "pilot": "PILOT-2",
+    "room": "courtyard",
+    "visitorGroup": "docents",
+    "materialRevision": "B2",
+    "sign": "OBS-72"
+  }
+]
