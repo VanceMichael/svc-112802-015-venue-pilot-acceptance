@@ -7,7 +7,8 @@
     "room": "east",
     "visitorGroup": "invited",
     "materialRevision": "B1",
-    "sign": "OBS-71"
+    "sign": "OBS-71",
+    "happenedAt": "2026-12-05T09:00:00+08:00"
   },
   {
     "id": "TR-8",
@@ -17,6 +18,7 @@
     "room": "courtyard",
     "visitorGroup": "docents",
     "materialRevision": "B2",
-    "sign": "OBS-72"
+    "sign": "OBS-72",
+    "happenedAt": "2026-12-06T10:00:00+08:00"
   }
 ]

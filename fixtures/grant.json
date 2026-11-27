@@ -11,7 +11,10 @@
       "invited"
     ],
     "purpose": "试用",
-    "revision": 1
+    "revision": 1,
+    "site": "hall-7",
+    "effectiveAt": "2026-12-05T08:00:00+08:00",
+    "reuseSites": []
   },
   {
     "id": "GR-2",
@@ -23,7 +26,10 @@
       "docents"
     ],
     "purpose": "试用",
-    "revision": 2
+    "revision": 2,
+    "site": "hall-7",
+    "effectiveAt": "2026-12-06T08:00:00+08:00",
+    "reuseSites": []
   },
   {
     "id": "GR-9",
@@ -35,6 +41,9 @@
       "docents"
     ],
     "purpose": "正式",
-    "revision": 1
+    "revision": 1,
+    "site": "hall-9",
+    "effectiveAt": "2026-12-05T09:00:00+08:00",
+    "reuseSites": []
   }
 ]
