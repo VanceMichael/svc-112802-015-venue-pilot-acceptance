@@ -1,0 +1,32 @@
+[
+  {
+    "id": "AM-11",
+    "pilot": "PILOT-2",
+    "site": "hall-9",
+    "stage": "交付上线",
+    "materialRevision": "B2",
+    "rooms": [
+      "courtyard"
+    ],
+    "agreedBy": [
+      "馆九",
+      "采购联合体",
+      "vendor-a"
+    ],
+    "effectiveAt": "2026-12-06T08:00:00+08:00"
+  },
+  {
+    "id": "AM-12",
+    "pilot": "PILOT-2",
+    "site": "hall-7",
+    "stage": "交付上线",
+    "materialRevision": "B2",
+    "rooms": [
+      "courtyard"
+    ],
+    "agreedBy": [
+      "vendor-a"
+    ],
+    "effectiveAt": null
+  }
+]

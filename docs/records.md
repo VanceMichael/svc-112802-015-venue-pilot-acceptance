@@ -11,3 +11,4 @@
 | `trial.json` | runRef 是馆方登记的现场演练，source 属于实际执行馆，materialRevision 指当次材料 |
 | `signoff.json` | observationRef 是馆方认可的原始证据，approvalScope 是某一阶段允许验收的范围。signedAt 为空表示签字尚未取得；site 是见证馆点。 |
 | `receipt.json` | signoff 对应采购验收记录，kind 是财务或开放平台的返回结果。 |
+| `amendment.json` | pilot、site 与 stage 界定变更作用范围，agreedBy 是分别签认的各方，effectiveAt 是新阶段约定生效时间。 |
