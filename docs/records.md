@@ -9,4 +9,5 @@
 | `pilot.json` | baselineRevision 是馆方确认的预期体验版本，deliverables 是约定阶段与款项上限 |
 | `grant.json` | visitorGroups/rooms 是馆方授权使用范围，purpose 区分受控试用和正式运营 |
 | `trial.json` | runRef 是馆方登记的现场演练，source 属于实际执行馆，materialRevision 指当次材料 |
-| `signoff.json` | observationRef 是馆方认可的原始证据，approvalScope 是某一阶段允许验收的范围 |
+| `signoff.json` | observationRef 是馆方认可的原始证据，approvalScope 是某一阶段允许验收的范围。signedAt 为空表示签字尚未取得；site 是见证馆点。 |
+| `receipt.json` | signoff 对应采购验收记录，kind 是财务或开放平台的返回结果。 |

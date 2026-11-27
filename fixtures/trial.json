@@ -20,5 +20,16 @@
     "materialRevision": "B2",
     "sign": "OBS-72",
     "happenedAt": "2026-12-06T10:00:00+08:00"
+  },
+  {
+    "id": "TR-9",
+    "runRef": "hall9-r1",
+    "source": "hall-9",
+    "pilot": "PILOT-2",
+    "room": "courtyard",
+    "visitorGroup": "public",
+    "materialRevision": "B2",
+    "sign": "OBS-73",
+    "happenedAt": "2026-12-06T10:30:00+08:00"
   }
 ]

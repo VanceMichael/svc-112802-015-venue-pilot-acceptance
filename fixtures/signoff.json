@@ -7,7 +7,10 @@
       "east"
     ],
     "observationRef": "OBS-71",
-    "seenRevision": "B1"
+    "seenRevision": "B1",
+    "site": "hall-7",
+    "signedAt": "2026-12-05T14:00:00+08:00",
+    "witness": "馆七"
   },
   {
     "id": "SG-9",
@@ -17,7 +20,10 @@
       "courtyard"
     ],
     "observationRef": "OBS-72",
-    "seenRevision": "B2"
+    "seenRevision": "B2",
+    "site": "hall-7",
+    "signedAt": null,
+    "witness": null
   },
   {
     "id": "SG-10",
@@ -28,5 +34,18 @@
     ],
     "observationRef": "OBS-72",
     "seenRevision": "B2"
+  },
+  {
+    "id": "SG-11",
+    "pilot": "PILOT-2",
+    "site": "hall-9",
+    "deliverable": "交付上线",
+    "approvalScope": [
+      "courtyard"
+    ],
+    "observationRef": "OBS-73",
+    "seenRevision": "B2",
+    "witness": "馆九",
+    "signedAt": "2026-12-07T11:30:00+08:00"
   }
 ]

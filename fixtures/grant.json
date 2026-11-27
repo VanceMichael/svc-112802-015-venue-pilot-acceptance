@@ -45,5 +45,20 @@
     "site": "hall-9",
     "effectiveAt": "2026-12-05T09:00:00+08:00",
     "reuseSites": []
+  },
+  {
+    "id": "GR-10",
+    "pilot": "PILOT-2",
+    "site": "hall-9",
+    "rooms": [
+      "courtyard"
+    ],
+    "visitorGroups": [
+      "public"
+    ],
+    "purpose": "正式",
+    "revision": 1,
+    "effectiveAt": "2026-12-06T07:00:00+08:00",
+    "reuseSites": []
   }
 ]
